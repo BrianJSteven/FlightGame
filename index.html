@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#07082a">
+<meta name="description" content="X-Caliber Starfall. Fly twelve sectors, blast enemy squadrons and take down three flagships in this pixel-art arcade shooter.">
+<title>X-Caliber · Starfall</title>
+<link rel="icon" href="assets/jet.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app" data-page="home">
+  <div id="scenery"><img id="keyArt" src="assets/starfall.png" alt="" draggable="false"><canvas id="twinkle"></canvas></div>
+  <canvas id="battle" tabindex="-1" aria-label="Starfall combat arena"></canvas>
+  <section id="home" aria-label="Main menu">
+    <div id="record"><span data-icon="cup"></span><div>HIGH SCORE<strong id="best">000000</strong></div></div>
+    <div id="mainMenu">
+      <h1 aria-label="X-Caliber Starfall"><canvas id="logo" width="260" height="51"></canvas><span id="subLogo"><i></i><b>STARFALL</b><i></i></span></h1>
+      <nav id="menu" aria-label="Game options"></nav>
+    </div>
+    <footer><span id="keys"><kbd>↑</kbd><kbd>↓</kbd> Select <kbd>Enter</kbd> Confirm</span><span class="credit">A TEMPLEOS TRIBUTE</span></footer>
+  </section>
+  <aside id="toolbar">
+    <button id="pauseBtn" class="square" data-icon="pause" aria-label="Pause" title="Pause (P)"></button>
+    <button id="audioBtn" class="square" aria-label="Mute" title="Toggle audio (M)"></button>
+    <button id="fullBtn" class="square" data-icon="expand" aria-label="Enter full screen" title="Full screen"></button>
+  </aside>
+  <div id="hud" aria-hidden="true"></div>
+  <div id="touch">
+    <div id="stick"><span></span></div>
+    <button id="bombTouch" aria-label="Launch nova"></button><button id="dashTouch" aria-label="Dash"></button>
+  </div>
+  <div id="overlay" hidden><section id="panel" role="dialog" aria-modal="true" aria-labelledby="panelTitle"></section></div>
+  <aside id="toast" role="status"></aside>
+</main>
+<noscript>This game needs JavaScript enabled.</noscript>
+<script src="src/art.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/game.js"></script>
+<script src="src/draw.js"></script>
+<script src="src/ui.js"></script>
+</body>
+</html>
